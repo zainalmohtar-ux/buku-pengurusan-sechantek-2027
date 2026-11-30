@@ -282,7 +282,7 @@
     // =========================================================================
     // DATA INDUK BUKU PENGURUSAN SEKOLAH SESI 2027 - SK SERI CHANTEK (JBA0010)
     // =========================================================================
-    const STORAGE_KEY = 'sk_seri_chantek_buku_pengurusan_2027_html_v4';
+    const STORAGE_KEY = 'sk_seri_chantek_buku_pengurusan_2027_html_v5';
 
     const INITIAL_DATA = {
       profil: {
@@ -438,6 +438,38 @@
         { id: 'c2', fasa: 'Fasa 2 (Pencerapan & Semakan Bil. 1)', tempoh: 'Februari – Jun 2027', pencerap: 'Guru Besar, GPK & Ketua Panitia', tindakan: 'Pencerapan PdPc Bil. 1 bermula 03 Feb 2027 serta pemantauan buku latihan murid.' },
         { id: 'c3', fasa: 'Fasa 3 (Pencerapan & Semakan Bil. 2)', tempoh: 'Julai – Oktober 2027', pencerap: 'Guru Besar, GPK & Ketua Panitia', tindakan: 'Pencerapan PdPc Bil. 2 bermula 12 Jul 2027 dan pemantauan hasil kerja murid kali ke-2.' }
       ],
+      jadualPencerapGuru: [
+        { id: 'pg1', pencerap: 'EN. ZAINAL BIN MOHTAR (Guru Besar)', fasa1: 'Feb – Mac 2027', fasa2: 'Julai 2027', guruDicerap: '1. Pn. Hjh. Rozita binti Kamari (GPK Pentadbiran)\n2. En. Mohd Hanif bin Kadis (GPK HEM)\n3. En. Shahrun Razi bin Tawfek Ahmad (GPK Kokurikulum)\n4. Pn. Norizan binti Mohd Yusof (KP BM)\n5. Pn. Norazilah binti Samijan (KP Matematik)' },
+        { id: 'pg2', pencerap: 'PN. HJH. ROZITA BINTI KAMARI (GPK Pentadbiran)', fasa1: 'Mac – April 2027', fasa2: 'Ogos 2027', guruDicerap: '1. Cik Nur Muiezah binti Muhydin (KP BI)\n2. Pn. Nor Hazlila binti Basiran (KP Sains)\n3. Pn. Puspawati binti Parni (SU Kurikulum / KP Sejarah)\n4. Pn. Salbiah binti Buang (KP Pendidikan Islam)\n5. Cik Hjh. Farah Wahida binti Mohd Som (Prasekolah)' },
+        { id: 'pg3', pencerap: 'EN. MOHD HANIF BIN KADIS (GPK HEM)', fasa1: 'April – Mei 2027', fasa2: 'September 2027', guruDicerap: '1. Pn. Kamaliah binti Saaban (SU HEM / KP Bahasa Arab)\n2. Pn. Mahyun binti Ma’arof (Guru Pemulihan Khas)\n3. En. Ghozahar bin Ghozi (Penyelaras 3K)\n4. Pn. Siti Fatimah binti Ahmad (Kesihatan Murid)\n5. En. Naim Siddiqi bin Muhd Suhimi (SU PBD & UASA)' },
+        { id: 'pg4', pencerap: 'EN. SHAHRUN RAZI BIN TAWFEK AHMAD (GPK Kokurikulum)', fasa1: 'Mei – Jun 2027', fasa2: 'Oktober 2027', guruDicerap: '1. En. Ahmad Hariz Aiman bin Hishammudin (SU Kokurikulum)\n2. En. Hasbun Nazli bin Komar (SU Sukan / KP RBT)\n3. En. Mohamad Jamsari bin Parmo (SU JPKA / JKPAK)\n4. En. Mohamad Azzrul Ariff bin Hamsan (APDM / TVPSS)\n5. En. Mohd Harith bin Abdul Rahim (KP PJ / SEGAK)\n6. Cik Nur Mahira binti Mohamad Robani (KP PSV / Sivik)\n7. Pn. Siti Nadira binti Abu Samah (SU PAJSK / ICT)' }
+      ],
+      dasarBidang: {
+        pentadbiran: [
+          { id: 'dp1', tajuk: 'Waktu Kehadiran & Perakam Waktu', butiran: 'Semua guru dan AKP wajib merakam waktu hadir sebelum jam 7.20 pagi (Isnin – Jumaat) dan waktu pulang mengikut jadual rasmi KPM.' },
+          { id: 'dp2', tajuk: 'Permohonan Cuti (CRK / Cuti Sakit)', butiran: 'Permohonan Cuti Rehat Khas (CRK) hendaklah dimohon melalui sistem HRMIS sekurang-kurangnya 3 hari sebelum tarikh bercuti dan dimaklumkan kepada Guru Besar.' },
+          { id: 'dp3', tajuk: 'Pengurusan Mesyuarat & Minit', butiran: 'Notis mesyuarat diedarkan 3 hari sebelum mesyuarat dan minit mesyuarat wajib disiapkan dalam tempoh 7 hari bekerja.' },
+          { id: 'dp4', tajuk: 'Pembangunan Profesional (SPLKPM)', butiran: 'Semua guru disasarkan melengkapkan sekurang-kurangnya 5 hari (42 jam) berkursus / PLC setahun dalam sistem SPLKPM.' }
+        ],
+        kurikulum: [
+          { id: 'dk1', tajuk: 'Penghantaran e-RPH Mingguan', butiran: 'e-RPH hendaklah dilengkapkan dan dihantar untuk semakan pentadbir setiap hari Khamis sebelum jam 5.00 petang.' },
+          { id: 'dk2', tajuk: 'Dasar Guru Ganti (Relief)', butiran: 'Guru yang bercuti/berkursus perlu menyediakan bahan PdPc terarah untuk kelas yang ditinggalkan bagi memastikan pembelajaran murid berterusan.' },
+          { id: 'dk3', tajuk: 'Semakan Buku Latihan & Hasil Kerja', butiran: 'Guru mata pelajaran menyemak buku latihan murid secara berkala dan menyerahkan sampel buku kepada pentadbir mengikut jadual Fasa 1 & Fasa 2.' },
+          { id: 'dk4', tajuk: 'Pentaksiran Bilik Darjah (PBD) & UASA', butiran: 'Perekodan tahap penguasaan PBD dalam sistem idMe dilaksanakan secara berterusan dan dilaporkan 2 kali setahun (Pertengahan & Akhir Tahun).' }
+        ],
+        hem: [
+          { id: 'dh1', tajuk: 'Rekod Kehadiran Murid (APDM)', butiran: 'Guru kelas wajib melengkapkan kehadiran murid dalam sistem APDM sebelum jam 8.30 pagi setiap hari persekolahan (KPI Kehadiran ≥ 95%).' },
+          { id: 'dh2', tajuk: 'Prosedur Murid Sakit & Balik Awal', butiran: 'Murid yang tidak sihat direhatkan di Bilik Rawatan dan ibu bapa dihubungi. Ibu bapa wajib mengisi Buku Rekod Keluar Murid di pejabat sebelum membawa anak pulang.' },
+          { id: 'dh3', tajuk: 'Program Guru Penyayang & RMT', butiran: 'Guru bertugas menyambut kehadiran murid di pintu pagar bermula jam 7.00 pagi dan memantau murid RMT makan sebelum sesi PdPc bermula.' },
+          { id: 'dh4', tajuk: 'Perekodan Sahsiah (SSDM 2.0)', butiran: 'Semua guru digalakkan merekod amalan baik murid serta kes salah laku disiplin secara telus dalam sistem SSDM 2.0.' }
+        ],
+        kokurikulum: [
+          { id: 'dko1', tajuk: 'Perjumpaan Mingguan Kokurikulum', butiran: 'Aktiviti kokurikulum dijalankan setiap hari Rabu mengikut giliran Unit Beruniform, Kelab/Persatuan dan 1Murid 1Sukan (minimum 12 kali perjumpaan setahun).' },
+          { id: 'dko2', tajuk: 'Pemakaian Pakaian Seragam', butiran: 'Semua guru dan murid digalakkan memakai pakaian seragam unit beruniform lengkap pada setiap hari Rabu.' },
+          { id: 'dko3', tajuk: 'Keselamatan & Kebenaran Ibu Bapa', butiran: 'Borang kebenaran ibu bapa dan surat akuan kesihatan wajib diperoleh sebelum membawa murid menyertai kejohanan sukan atau aktiviti luar sekolah.' },
+          { id: 'dko4', tajuk: 'Pentaksiran PAJSK & Ujian SEGAK', butiran: 'Ujian SEGAK dilaksanakan 2 kali setahun (Mac & Ogos) manakala markah PAJSK dilengkapkan sebelum November 2027.' }
+        ]
+      },
       jkHem: [
         { id: 'h1', nama: '1. Jawatankuasa Induk HEM & APDM', peneraju: 'Timb. Pengerusi: En. Mohd Hanif bin Kadis\nSetiausaha Unit HEM: Pn. Kamaliah binti Saaban\nPenyelaras APDM & Pendaftaran: En. Mohamad Azzrul Ariff', tugas: 'Merancang dasar kebajikan, kehadiran harian APDM dan pendaftaran murid.' },
         { id: 'h2', nama: '2. Disiplin (SSDM), Pengawas, UBK & PPDa', peneraju: 'Disiplin SSDM & Pengawas: Pn. Norazilah binti Samijan\nBimbingan & Kaunseling: Pn. Salbiah binti Buang\nGuru Penyayang: Pn. Kamaliah | PPDa: Pn. Puspawati\nLawatan Sekolah: Cik Nur Muiezah binti Muhydin', tugas: 'Menguatkuasa peraturan sekolah, sesi kaunseling, Guru Penyayang dan Minggu PPDa.' },
@@ -1020,6 +1052,34 @@
       saveState();
       renderAll();
       showToast('Rekod telah dipadam.');
+    }
+
+    function updateDasarField(bidangKey, id, field, value) {
+      if (!appData.dasarBidang || !appData.dasarBidang[bidangKey]) return;
+      const item = appData.dasarBidang[bidangKey].find((i) => i.id === id);
+      if (item) {
+        item[field] = value;
+        saveState();
+      }
+    }
+
+    function addDasarItem(bidangKey) {
+      if (!appData.dasarBidang) appData.dasarBidang = { pentadbiran: [], kurikulum: [], hem: [], kokurikulum: [] };
+      appData.dasarBidang[bidangKey].push({
+        id: `dasar_${bidangKey}_${Date.now()}`,
+        tajuk: 'Ketetapan Baharu',
+        butiran: 'Huraian dasar pengoperasian bidang.'
+      });
+      saveState();
+      renderMainContent();
+      showToast('Ketetapan dasar baharu ditambah!');
+    }
+
+    function deleteDasarItem(bidangKey, id) {
+      appData.dasarBidang[bidangKey] = appData.dasarBidang[bidangKey].filter((i) => i.id !== id);
+      saveState();
+      renderMainContent();
+      showToast('Ketetapan dasar dipadam.');
     }
 
     function setFilterKumpulanBertugas(val) {
@@ -1652,7 +1712,9 @@
               </div>
             </div>
 
-            ${renderTakwimSection('B4. Takwim Khusus Pengurusan & Pentadbiran', takwimPent, 'Pentadbiran')}
+            ${renderDasarSection('B4. Ketetapan & Dasar Pengoperasian Pentadbiran', 'pentadbiran')}
+
+            ${renderTakwimSection('B5. Takwim Khusus Pengurusan & Pentadbiran', takwimPent, 'Pentadbiran')}
           </div>`;
         lucide.createIcons();
         return;
@@ -1665,10 +1727,10 @@
           <div class="space-y-6">
             ${renderCommitteeTable('C1. Jawatankuasa Induk Kurikulum & Panitia Mata Pelajaran', 'jkKurikulum', appData.jkKurikulum)}
 
-            <!-- C2. Jadual Pencerapan PdPc -->
+            <!-- C2. Jadual Fasa Pencerapan PdPc -->
             <div class="bg-white rounded-2xl border border-slate-200/90 shadow-xs overflow-hidden">
               <div class="bg-gradient-to-r from-[#0B2239] to-[#16385C] px-5 py-3.5 border-b-2 border-[#FACC15]">
-                <h2 class="text-sm font-extrabold uppercase tracking-wider text-white">C2. Jadual Pencerapan PdPc &amp; Semakan Hasil Kerja Murid 2027</h2>
+                <h2 class="text-sm font-extrabold uppercase tracking-wider text-white">C2. Fasa Pelaksanaan Pencerapan PdPc &amp; Semakan Hasil Kerja Murid 2027</h2>
               </div>
               <div class="overflow-x-auto">
                 <table class="w-full text-left border-collapse text-sm">
@@ -1696,7 +1758,54 @@
               </div>
             </div>
 
-            ${renderTakwimSection('C3. Takwim Khusus Pengurusan Kurikulum', takwimKuri, 'Kurikulum')}
+            <!-- C3. Jadual Terperinci Pencerapan PdPc & Semakan Buku Mengikut Nama Guru -->
+            <div class="bg-white rounded-2xl border border-slate-200/90 shadow-xs overflow-hidden">
+              <div class="bg-gradient-to-r from-[#0B2239] to-[#16385C] px-5 py-3.5 flex items-center justify-between border-b-2 border-[#FACC15]">
+                <div>
+                  <h2 class="text-sm font-extrabold uppercase tracking-wider text-white">C3. Jadual Agihan Pegawai Pencerap &amp; Senarai Guru Dicerap 2027</h2>
+                  <p class="text-xs text-slate-300 mt-0.5">Merangkumi pencerapan PdPc Standard 4 SKPM Kualiti@Sekolah dan semakan buku latihan murid</p>
+                </div>
+                ${isAdminMode ? `<button onclick="addItem('jadualPencerapGuru', { pencerap: 'Nama Pegawai Pencerap', fasa1: 'Mac 2027', fasa2: 'Ogos 2027', guruDicerap: '1. [Nama Guru]' })" class="rounded-lg bg-[#FACC15] px-2.5 py-1 text-xs font-extrabold text-slate-950">+ Tambah Pencerap</button>` : ''}
+              </div>
+              <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse text-sm">
+                  <thead>
+                    <tr class="bg-slate-100/90 border-b border-slate-200 text-xs uppercase text-slate-600">
+                      <th class="py-3 px-4 font-bold w-1/4">Pegawai Pencerap</th>
+                      <th class="py-3 px-4 font-bold w-32">Fasa 1 (Bil. 1)</th>
+                      <th class="py-3 px-4 font-bold w-32">Fasa 2 (Bil. 2)</th>
+                      <th class="py-3 px-4 font-bold">Senarai Guru yang Dicerap</th>
+                      ${isAdminMode ? '<th class="py-3 px-4 w-12"></th>' : ''}
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-slate-100">
+                    ${(appData.jadualPencerapGuru || [])
+                      .map(
+                        (pg, idx) => `<tr class="hover:bg-amber-50/40 ${idx % 2 === 1 ? 'bg-slate-50/40' : ''}">
+                          <td class="py-3.5 px-4 font-bold text-[#0B2239] align-top">
+                            ${isAdminMode ? `<input type="text" value="${escHtml(pg.pencerap)}" onchange="updateItemField('jadualPencerapGuru','${pg.id}','pencerap',this.value)" class="w-full rounded border border-amber-400 bg-amber-50 px-2 py-1 text-xs"/>` : escHtml(pg.pencerap)}
+                          </td>
+                          <td class="py-3.5 px-4 font-semibold text-amber-800 align-top text-xs">
+                            ${isAdminMode ? `<input type="text" value="${escHtml(pg.fasa1)}" onchange="updateItemField('jadualPencerapGuru','${pg.id}','fasa1',this.value)" class="w-full rounded border border-amber-400 bg-amber-50 px-1.5 py-1 text-xs"/>` : escHtml(pg.fasa1)}
+                          </td>
+                          <td class="py-3.5 px-4 font-semibold text-indigo-800 align-top text-xs">
+                            ${isAdminMode ? `<input type="text" value="${escHtml(pg.fasa2)}" onchange="updateItemField('jadualPencerapGuru','${pg.id}','fasa2',this.value)" class="w-full rounded border border-amber-400 bg-amber-50 px-1.5 py-1 text-xs"/>` : escHtml(pg.fasa2)}
+                          </td>
+                          <td class="py-3.5 px-4 text-slate-700 whitespace-pre-line align-top text-xs sm:text-sm">
+                            ${isAdminMode ? `<textarea rows="5" onchange="updateItemField('jadualPencerapGuru','${pg.id}','guruDicerap',this.value)" class="w-full rounded border border-amber-400 bg-amber-50 px-2 py-1 text-xs">${escHtml(pg.guruDicerap)}</textarea>` : escHtml(pg.guruDicerap)}
+                          </td>
+                          ${isAdminMode ? `<td class="py-3.5 px-4 text-right align-top"><button onclick="deleteItem('jadualPencerapGuru','${pg.id}')" class="text-rose-600 p-1"><i data-lucide="trash-2" class="h-4 w-4"></i></button></td>` : ''}
+                        </tr>`
+                      )
+                      .join('')}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            ${renderDasarSection('C4. Ketetapan & Dasar Pengoperasian Kurikulum', 'kurikulum')}
+
+            ${renderTakwimSection('C5. Takwim Khusus Pengurusan Kurikulum', takwimKuri, 'Kurikulum')}
           </div>`;
         lucide.createIcons();
         return;
@@ -1840,7 +1949,9 @@
               </div>
             </div>
 
-            ${renderTakwimSection('D4. Takwim Khusus Pengurusan Hal Ehwal Murid (HEM)', takwimHem, 'HEM')}
+            ${renderDasarSection('D4. Ketetapan & Dasar Pengoperasian Hal Ehwal Murid (HEM)', 'hem')}
+
+            ${renderTakwimSection('D5. Takwim Khusus Pengurusan Hal Ehwal Murid (HEM)', takwimHem, 'HEM')}
           </div>`;
         lucide.createIcons();
         return;
@@ -1852,10 +1963,46 @@
         container.innerHTML = `
           <div class="space-y-6">
             ${renderCommitteeTable('E1. Jawatankuasa Induk & Unit Kokurikulum 2027', 'jkKoko', appData.jkKoko)}
-            ${renderTakwimSection('E2. Takwim Khusus Pengurusan Kokurikulum & Sukan', takwimKoko, 'Kokurikulum')}
+            ${renderDasarSection('E2. Ketetapan & Dasar Pengoperasian Kokurikulum', 'kokurikulum')}
+            ${renderTakwimSection('E3. Takwim Khusus Pengurusan Kokurikulum & Sukan', takwimKoko, 'Kokurikulum')}
           </div>`;
         lucide.createIcons();
       }
+    }
+
+    // Pembantu Jadual Ketetapan & Dasar Bidang
+    function renderDasarSection(title, bidangKey) {
+      const items = (appData.dasarBidang && appData.dasarBidang[bidangKey]) || [];
+      return `
+        <div class="bg-white rounded-2xl border border-slate-200/90 shadow-xs overflow-hidden">
+          <div class="bg-gradient-to-r from-[#0B2239] to-[#16385C] px-5 py-3.5 flex items-center justify-between border-b-2 border-[#FACC15]">
+            <div class="flex items-center gap-2">
+              <i data-lucide="file-text" class="h-4 w-4 text-[#FACC15]"></i>
+              <h2 class="text-sm font-extrabold uppercase tracking-wider text-white">${escHtml(title)}</h2>
+            </div>
+            ${isAdminMode ? `<button onclick="addDasarItem('${bidangKey}')" class="rounded-lg bg-[#FACC15] px-2.5 py-1 text-xs font-extrabold text-slate-950">+ Tambah Dasar</button>` : ''}
+          </div>
+          <div class="p-4 sm:p-5 grid grid-cols-1 md:grid-cols-2 gap-3.5">
+            ${items
+              .map(
+                (d, idx) => `<div class="rounded-xl bg-slate-50/90 border border-slate-200/80 border-l-4 border-l-[#0B2239] p-3.5 flex items-start justify-between gap-2">
+                  <div class="flex-1 min-w-0">
+                    <div class="flex items-center gap-2">
+                      <span class="inline-flex items-center justify-center h-5 w-5 rounded-md bg-[#0B2239] text-[#FACC15] text-[10px] font-black shrink-0">${idx + 1}</span>
+                      <h3 class="text-xs sm:text-sm font-extrabold text-[#0B2239]">
+                        ${isAdminMode ? `<input type="text" value="${escHtml(d.tajuk)}" onchange="updateDasarField('${bidangKey}','${d.id}','tajuk',this.value)" class="w-full rounded border border-amber-400 bg-amber-50 px-2 py-0.5 text-xs"/>` : escHtml(d.tajuk)}
+                      </h3>
+                    </div>
+                    <p class="mt-1.5 text-xs text-slate-700 leading-relaxed">
+                      ${isAdminMode ? `<textarea rows="2" onchange="updateDasarField('${bidangKey}','${d.id}','butiran',this.value)" class="w-full rounded border border-amber-400 bg-amber-50 px-2 py-1 text-xs">${escHtml(d.butiran)}</textarea>` : escHtml(d.butiran)}
+                    </p>
+                  </div>
+                  ${isAdminMode ? `<button onclick="deleteDasarItem('${bidangKey}','${d.id}')" class="text-rose-600 p-1 shrink-0"><i data-lucide="trash-2" class="h-4 w-4"></i></button>` : ''}
+                </div>`
+              )
+              .join('')}
+          </div>
+        </div>`;
     }
 
     // Pembantu Jadual Jawatankuasa
