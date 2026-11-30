@@ -282,7 +282,7 @@
     // =========================================================================
     // DATA INDUK BUKU PENGURUSAN SEKOLAH SESI 2027 - SK SERI CHANTEK (JBA0010)
     // =========================================================================
-    const STORAGE_KEY = 'sk_seri_chantek_buku_pengurusan_2027_html_v3';
+    const STORAGE_KEY = 'sk_seri_chantek_buku_pengurusan_2027_html_v4';
 
     const INITIAL_DATA = {
       profil: {
@@ -376,7 +376,7 @@
       },
       aksesPantas: [
         { id: 'ap1', nama: 'Smart Takwim 2027', sub: 'Takwim Sekolah SK Seri Chantek', url: 'https://sechantek-smart-takwim-2027.web.app/' },
-        { id: 'ap2', nama: 'Smart Task', sub: 'Agihan Tugas Guru', url: 'https://zainalmohtar-ux.github.io/buku-pengurusan-sechantek-2027/exec' },
+        { id: 'ap2', nama: 'Smart Task', sub: 'Agihan Tugas Guru', url: 'https://script.google.com/macros/s/AKfycbzwFIH7x02mYbamUzx-nXK3C3H5wPKAIvcRgqvesRCJ_0AtA8_FW9ajj4QWxcZi49Wo/exec' },
         { id: 'ap3', nama: 'SeChantek TVPSS', sub: 'Portal Media & TV Sekolah', url: 'https://sites.google.com/view/sechantektvpss/home' },
         { id: 'ap4', nama: 'Smart Centre', sub: 'Pusat Rujukan Digital', url: 'https://script.google.com/macros/s/AKfycbw40K5ahnSaQR9yEwfbYiiKewfYX4Ar-1tNKLDGHtzCFyjfQ5qCONWoM7F8pien_vDd/exec' }
       ],
@@ -456,6 +456,384 @@
         { id: 'gk9', tahun: 'Tahun 5', kelas: '5 Bijak', guruKelas: 'Pn. Puspawati binti Parni', pembantu: 'Pn. Norizan binti Mohd Yusof' },
         { id: 'gk10', tahun: 'Tahun 6', kelas: '6 Cerdik', guruKelas: 'Cik Nur Muiezah binti Muhydin', pembantu: 'Pn. Salbiah binti Buang' }
       ],
+      guruBertugas: [
+        {
+          id: 'gb01',
+          minggu: 'M01',
+          kumpulan: 'Kumpulan 1',
+          tarikh: '04.01 – 08.01.2027',
+          guru: '1. En. Ahmad Hariz Aiman (Ketua • Pagar & Laporan)\n2. En. Ghozahar bin Ghozi (Perhimpunan & Siaraya)\n3. Cik Hjh. Farah Wahida (Kantin & RMT)\n4. Pn. Kamaliah binti Saaban (Kebersihan & Kesihatan)',
+          tema: 'Selamat Kembali ke Sekolah & Peraturan Sekolah'
+        },
+        {
+          id: 'gb02',
+          minggu: 'M02',
+          kumpulan: 'Kumpulan 2',
+          tarikh: '11.01 – 15.01.2027',
+          guru: '1. En. Hasbun Nazli bin Komar (Ketua • Pagar & Laporan)\n2. Pn. Mahyun binti Ma’arof (Perhimpunan & Buku Laporan)\n3. Pn. Norazilah binti Samijan (Kantin, RMT & Disiplin)',
+          tema: 'Adab, Sahsiah Terpuji & Program Guru Penyayang'
+        },
+        {
+          id: 'gb03',
+          minggu: 'M03',
+          kumpulan: 'Kumpulan 3',
+          tarikh: '18.01 – 22.01.2027',
+          guru: '1. En. Mohamad Jamsari bin Parmo (Ketua • Pagar & Laporan)\n2. Pn. Nor Hazlila binti Basiran (Perhimpunan & Siaraya)\n3. Pn. Norizan binti Mohd Yusof (Kantin, RMT & Keceriaan)',
+          tema: 'Kebersihan Diri & Pertandingan Keceriaan Kelas'
+        },
+        {
+          id: 'gb04',
+          minggu: 'M04',
+          kumpulan: 'Kumpulan 4',
+          tarikh: '25.01 – 29.01.2027',
+          guru: '1. En. Mohamad Azzrul Ariff (Ketua • Pagar & Laporan)\n2. Cik Nur Mahira binti Mohamad Robani (Perhimpunan & Sijil)\n3. Cik Nur Muiezah binti Muhydin (Kantin, RMT & Kesihatan)',
+          tema: 'Kepimpinan Murid & Majlis Pentauliahan Pengawas'
+        },
+        {
+          id: 'gb05',
+          minggu: 'M05',
+          kumpulan: 'Kumpulan 5',
+          tarikh: '01.02 – 05.02.2027',
+          guru: '1. En. Mohd Harith bin Abdul Rahim (Ketua • Pagar & Laporan)\n2. Pn. Puspawati binti Parni (Perhimpunan & Siaraya)\n3. Pn. Salbiah binti Buang (Kantin, RMT & Kebajikan)',
+          tema: 'Gaya Hidup Sihat, Merentas Desa & Penutup Transisi Tahun 1'
+        },
+        {
+          id: 'gb06',
+          minggu: 'M06',
+          kumpulan: 'Kumpulan 6',
+          tarikh: '08.02 – 12.02.2027',
+          guru: '1. En. Naim Siddiqi bin Muhd Suhimi (Ketua • Pagar & Laporan)\n2. Pn. Siti Fatimah binti Ahmad (Perhimpunan & Kesihatan)\n3. Pn. Siti Nadira binti Abu Samah (Kantin, RMT & Disiplin)',
+          tema: 'Keselamatan Sekolah & Latihan Kebakaran Bil. 1'
+        },
+        {
+          id: 'gb07',
+          minggu: 'M07',
+          kumpulan: 'Kumpulan 1',
+          tarikh: '15.02 – 19.02.2027',
+          guru: '1. En. Ahmad Hariz Aiman (Ketua)\n2. En. Ghozahar bin Ghozi\n3. Cik Hjh. Farah Wahida\n4. Pn. Kamaliah binti Saaban',
+          tema: 'Menghormati Kepelbagaian Budaya & Perpaduan'
+        },
+        {
+          id: 'gb08',
+          minggu: 'M08',
+          kumpulan: 'Kumpulan 2',
+          tarikh: '22.02 – 26.02.2027',
+          guru: '1. En. Hasbun Nazli bin Komar (Ketua)\n2. Pn. Mahyun binti Ma’arof\n3. Pn. Norazilah binti Samijan',
+          tema: 'Budaya Membaca, NILAM & Cintai Buku Teks'
+        },
+        {
+          id: 'gb09',
+          minggu: 'M09',
+          kumpulan: 'Kumpulan 3',
+          tarikh: '01.03 – 05.03.2027',
+          guru: '1. En. Mohamad Jamsari bin Parmo (Ketua)\n2. Pn. Nor Hazlila binti Basiran\n3. Pn. Norizan binti Mohd Yusof',
+          tema: 'Keselamatan Diri & Keluarga Semasa Cuti Penggal 1'
+        },
+        {
+          id: 'gb_cuti1',
+          minggu: 'CUTI P1',
+          kumpulan: 'Cuti Penggal 1',
+          tarikh: '06.03 – 14.03.2027',
+          guru: 'Cuti Penggal 1 Sesi Persekolahan 2027 (Kumpulan B • 9 Hari)',
+          tema: 'Cuti Persekolahan Penggal 1'
+        },
+        {
+          id: 'gb10',
+          minggu: 'M10',
+          kumpulan: 'Kumpulan 4',
+          tarikh: '15.03 – 19.03.2027',
+          guru: '1. En. Mohamad Azzrul Ariff (Ketua)\n2. Cik Nur Mahira binti Mohamad Robani\n3. Cik Nur Muiezah binti Muhydin',
+          tema: 'Semangat Baharu & Disiplin Perhimpunan Kokurikulum'
+        },
+        {
+          id: 'gb11',
+          minggu: 'M11',
+          kumpulan: 'Kumpulan 5',
+          tarikh: '22.03 – 26.03.2027',
+          guru: '1. En. Mohd Harith bin Abdul Rahim (Ketua)\n2. Pn. Puspawati binti Parni\n3. Pn. Salbiah binti Buang',
+          tema: 'Amalan Berjimat Cermat & Budaya Menabung'
+        },
+        {
+          id: 'gb12',
+          minggu: 'M12',
+          kumpulan: 'Kumpulan 6',
+          tarikh: '29.03 – 02.04.2027',
+          guru: '1. En. Naim Siddiqi bin Muhd Suhimi (Ketua)\n2. Pn. Siti Fatimah binti Ahmad\n3. Pn. Siti Nadira binti Abu Samah',
+          tema: 'Pengurusan Masa & Persediaan Minggu PPDa'
+        },
+        {
+          id: 'gb13',
+          minggu: 'M13',
+          kumpulan: 'Kumpulan 1',
+          tarikh: '05.04 – 09.04.2027',
+          guru: '1. En. Ahmad Hariz Aiman (Ketua)\n2. En. Ghozahar bin Ghozi\n3. Cik Hjh. Farah Wahida\n4. Pn. Kamaliah binti Saaban',
+          tema: 'Minggu Pendidikan Pencegahan Dadah (PPDa) & Hari Kantin'
+        },
+        {
+          id: 'gb14',
+          minggu: 'M14',
+          kumpulan: 'Kumpulan 2',
+          tarikh: '12.04 – 16.04.2027',
+          guru: '1. En. Hasbun Nazli bin Komar (Ketua)\n2. Pn. Mahyun binti Ma’arof\n3. Pn. Norazilah binti Samijan',
+          tema: 'Keusahawanan Muda & Sahsiah Terpuji'
+        },
+        {
+          id: 'gb15',
+          minggu: 'M15',
+          kumpulan: 'Kumpulan 3',
+          tarikh: '19.04 – 23.04.2027',
+          guru: '1. En. Mohamad Jamsari bin Parmo (Ketua)\n2. Pn. Nor Hazlila binti Basiran\n3. Pn. Norizan binti Mohd Yusof',
+          tema: 'Program Kesihatan, Pemakanan Sihat & Pencegahan Denggi'
+        },
+        {
+          id: 'gb16',
+          minggu: 'M16',
+          kumpulan: 'Kumpulan 4',
+          tarikh: '26.04 – 30.04.2027',
+          guru: '1. En. Mohamad Azzrul Ariff (Ketua)\n2. Cik Nur Mahira binti Mohamad Robani\n3. Cik Nur Muiezah binti Muhydin',
+          tema: 'Budi Bahasa Budaya Kita & Hormati Warga Emas'
+        },
+        {
+          id: 'gb17',
+          minggu: 'M17',
+          kumpulan: 'Kumpulan 5',
+          tarikh: '03.05 – 07.05.2027',
+          guru: '1. En. Mohd Harith bin Abdul Rahim (Ketua)\n2. Pn. Puspawati binti Parni\n3. Pn. Salbiah binti Buang',
+          tema: 'Persediaan Pentaksiran PBD Pertengahan Tahun'
+        },
+        {
+          id: 'gb18',
+          minggu: 'M18',
+          kumpulan: 'Kumpulan 6',
+          tarikh: '10.05 – 14.05.2027',
+          guru: '1. En. Naim Siddiqi bin Muhd Suhimi (Ketua)\n2. Pn. Siti Fatimah binti Ahmad\n3. Pn. Siti Nadira binti Abu Samah',
+          tema: 'Kejujuran, Integriti & Menghargai Jasa Guru'
+        },
+        {
+          id: 'gb19',
+          minggu: 'M19',
+          kumpulan: 'Kumpulan 1',
+          tarikh: '17.05 – 21.05.2027',
+          guru: '1. En. Ahmad Hariz Aiman (Ketua)\n2. En. Ghozahar bin Ghozi\n3. Cik Hjh. Farah Wahida\n4. Pn. Kamaliah binti Saaban',
+          tema: 'Sambutan Hari Guru & Kejohanan Sukan Sekolah'
+        },
+        {
+          id: 'gb_cuti2',
+          minggu: 'CUTI PT',
+          kumpulan: 'Cuti Pertengahan',
+          tarikh: '22.05 – 06.06.2027',
+          guru: 'Cuti Pertengahan Tahun Sesi Persekolahan 2027 (Kumpulan B • 16 Hari)',
+          tema: 'Cuti Pertengahan Tahun 2027'
+        },
+        {
+          id: 'gb20',
+          minggu: 'M20',
+          kumpulan: 'Kumpulan 2',
+          tarikh: '07.06 – 11.06.2027',
+          guru: '1. En. Hasbun Nazli bin Komar (Ketua)\n2. Pn. Mahyun binti Ma’arof\n3. Pn. Norazilah binti Samijan',
+          tema: 'Selamat Kembali Penggal 2 & Azam Kecemerlangan'
+        },
+        {
+          id: 'gb21',
+          minggu: 'M21',
+          kumpulan: 'Kumpulan 3',
+          tarikh: '14.06 – 18.06.2027',
+          guru: '1. En. Mohamad Jamsari bin Parmo (Ketua)\n2. Pn. Nor Hazlila binti Basiran\n3. Pn. Norizan binti Mohd Yusof',
+          tema: 'Kebersihan Tandas, Kantin & Sekolah Lestari'
+        },
+        {
+          id: 'gb22',
+          minggu: 'M22',
+          kumpulan: 'Kumpulan 4',
+          tarikh: '21.06 – 25.06.2027',
+          guru: '1. En. Mohamad Azzrul Ariff (Ketua)\n2. Cik Nur Mahira binti Mohamad Robani\n3. Cik Nur Muiezah binti Muhydin',
+          tema: 'Kepimpinan Kokurikulum & Semangat Berpasukan'
+        },
+        {
+          id: 'gb23',
+          minggu: 'M23',
+          kumpulan: 'Kumpulan 5',
+          tarikh: '28.06 – 02.07.2027',
+          guru: '1. En. Mohd Harith bin Abdul Rahim (Ketua)\n2. Pn. Puspawati binti Parni\n3. Pn. Salbiah binti Buang',
+          tema: 'Etika Digital & Penggunaan DELIMa Secara Berhemah'
+        },
+        {
+          id: 'gb24',
+          minggu: 'M24',
+          kumpulan: 'Kumpulan 6',
+          tarikh: '05.07 – 09.07.2027',
+          guru: '1. En. Naim Siddiqi bin Muhd Suhimi (Ketua)\n2. Pn. Siti Fatimah binti Ahmad\n3. Pn. Siti Nadira binti Abu Samah',
+          tema: 'Minggu Pemeriksaan Kesihatan & Kekemasan Diri'
+        },
+        {
+          id: 'gb25',
+          minggu: 'M25',
+          kumpulan: 'Kumpulan 1',
+          tarikh: '12.07 – 16.07.2027',
+          guru: '1. En. Ahmad Hariz Aiman (Ketua)\n2. En. Ghozahar bin Ghozi\n3. Cik Hjh. Farah Wahida\n4. Pn. Kamaliah binti Saaban',
+          tema: 'Budaya Ilmu, Semakan Hasil Kerja & Kecemerlangan Akademik'
+        },
+        {
+          id: 'gb26',
+          minggu: 'M26',
+          kumpulan: 'Kumpulan 2',
+          tarikh: '19.07 – 23.07.2027',
+          guru: '1. En. Hasbun Nazli bin Komar (Ketua)\n2. Pn. Mahyun binti Ma’arof\n3. Pn. Norazilah binti Samijan',
+          tema: 'Amalan Ziarah Cakna & Sifar Ponteng Sekolah'
+        },
+        {
+          id: 'gb27',
+          minggu: 'M27',
+          kumpulan: 'Kumpulan 3',
+          tarikh: '26.07 – 30.07.2027',
+          guru: '1. En. Mohamad Jamsari bin Parmo (Ketua)\n2. Pn. Nor Hazlila binti Basiran\n3. Pn. Norizan binti Mohd Yusof',
+          tema: 'Latihan Kebakaran Bil. 2 & Keselamatan Jalan Raya'
+        },
+        {
+          id: 'gb28',
+          minggu: 'M28',
+          kumpulan: 'Kumpulan 4',
+          tarikh: '02.08 – 06.08.2027',
+          guru: '1. En. Mohamad Azzrul Ariff (Ketua)\n2. Cik Nur Mahira binti Mohamad Robani\n3. Cik Nur Muiezah binti Muhydin',
+          tema: 'Perasmian Bulan Kemerdekaan & Kibarkan Jalur Gemilang'
+        },
+        {
+          id: 'gb29',
+          minggu: 'M29',
+          kumpulan: 'Kumpulan 5',
+          tarikh: '09.08 – 13.08.2027',
+          guru: '1. En. Mohd Harith bin Abdul Rahim (Ketua)\n2. Pn. Puspawati binti Parni\n3. Pn. Salbiah binti Buang',
+          tema: 'Patriotisme, Rukun Negara & Jati Diri Bangsa'
+        },
+        {
+          id: 'gb30',
+          minggu: 'M30',
+          kumpulan: 'Kumpulan 6',
+          tarikh: '16.08 – 20.08.2027',
+          guru: '1. En. Naim Siddiqi bin Muhd Suhimi (Ketua)\n2. Pn. Siti Fatimah binti Ahmad\n3. Pn. Siti Nadira binti Abu Samah',
+          tema: 'Tokoh Kemerdekaan & Sejarah Tanah Air'
+        },
+        {
+          id: 'gb31',
+          minggu: 'M31',
+          kumpulan: 'Kumpulan 1',
+          tarikh: '23.08 – 27.08.2027',
+          guru: '1. En. Ahmad Hariz Aiman (Ketua)\n2. En. Ghozahar bin Ghozi\n3. Cik Hjh. Farah Wahida\n4. Pn. Kamaliah binti Saaban',
+          tema: 'Ambang Merdeka & Keselamatan Cuti Penggal 2'
+        },
+        {
+          id: 'gb_cuti3',
+          minggu: 'CUTI P2',
+          kumpulan: 'Cuti Penggal 2',
+          tarikh: '28.08 – 05.09.2027',
+          guru: 'Cuti Penggal 2 Sesi Persekolahan 2027 (Kumpulan B • 9 Hari)',
+          tema: 'Cuti Persekolahan Penggal 2'
+        },
+        {
+          id: 'gb32',
+          minggu: 'M32',
+          kumpulan: 'Kumpulan 2',
+          tarikh: '06.09 – 10.09.2027',
+          guru: '1. En. Hasbun Nazli bin Komar (Ketua)\n2. Pn. Mahyun binti Ma’arof\n3. Pn. Norazilah binti Samijan',
+          tema: 'Ceramah Keselamatan bersama PDRM & Pencegahan Buli'
+        },
+        {
+          id: 'gb33',
+          minggu: 'M33',
+          kumpulan: 'Kumpulan 3',
+          tarikh: '13.09 – 17.09.2027',
+          guru: '1. En. Mohamad Jamsari bin Parmo (Ketua)\n2. Pn. Nor Hazlila binti Basiran\n3. Pn. Norizan binti Mohd Yusof',
+          tema: 'Sambutan Hari Malaysia & Perpaduan Nasional'
+        },
+        {
+          id: 'gb34',
+          minggu: 'M34',
+          kumpulan: 'Kumpulan 4',
+          tarikh: '20.09 – 24.09.2027',
+          guru: '1. En. Mohamad Azzrul Ariff (Ketua)\n2. Cik Nur Mahira binti Mohamad Robani\n3. Cik Nur Muiezah binti Muhydin',
+          tema: 'Sifat Amanah, Jujur & Bertanggungjawab'
+        },
+        {
+          id: 'gb35',
+          minggu: 'M35',
+          kumpulan: 'Kumpulan 5',
+          tarikh: '27.09 – 01.10.2027',
+          guru: '1. En. Mohd Harith bin Abdul Rahim (Ketua)\n2. Pn. Puspawati binti Parni\n3. Pn. Salbiah binti Buang',
+          tema: 'Cintai Alam Sekitar & Kitar Semula (3R)'
+        },
+        {
+          id: 'gb36',
+          minggu: 'M36',
+          kumpulan: 'Kumpulan 6',
+          tarikh: '04.10 – 08.10.2027',
+          guru: '1. En. Naim Siddiqi bin Muhd Suhimi (Ketua)\n2. Pn. Siti Fatimah binti Ahmad\n3. Pn. Siti Nadira binti Abu Samah',
+          tema: 'Kecergasan Diri & Persediaan Hari Sukan Negara'
+        },
+        {
+          id: 'gb37',
+          minggu: 'M37',
+          kumpulan: 'Kumpulan 1',
+          tarikh: '11.10 – 15.10.2027',
+          guru: '1. En. Ahmad Hariz Aiman (Ketua)\n2. En. Ghozahar bin Ghozi\n3. Cik Hjh. Farah Wahida\n4. Pn. Kamaliah binti Saaban',
+          tema: 'Hari Sukan Negara & Pemantapan PAJSK'
+        },
+        {
+          id: 'gb38',
+          minggu: 'M38',
+          kumpulan: 'Kumpulan 2',
+          tarikh: '18.10 – 22.10.2027',
+          guru: '1. En. Hasbun Nazli bin Komar (Ketua)\n2. Pn. Mahyun binti Ma’arof\n3. Pn. Norazilah binti Samijan',
+          tema: 'Pentaksiran PBD Akhir Tahun & Fokus UASA'
+        },
+        {
+          id: 'gb39',
+          minggu: 'M39',
+          kumpulan: 'Kumpulan 3',
+          tarikh: '25.10 – 29.10.2027',
+          guru: '1. En. Mohamad Jamsari bin Parmo (Ketua)\n2. Pn. Nor Hazlila binti Basiran\n3. Pn. Norizan binti Mohd Yusof',
+          tema: 'Ketenangan Minda & Usaha Gigih Menghadapi Ujian'
+        },
+        {
+          id: 'gb40',
+          minggu: 'M40',
+          kumpulan: 'Kumpulan 4',
+          tarikh: '01.11 – 05.11.2027',
+          guru: '1. En. Mohamad Azzrul Ariff (Ketua)\n2. Cik Nur Mahira binti Mohamad Robani\n3. Cik Nur Muiezah binti Muhydin',
+          tema: 'Adab Terhadap Ibu Bapa, Guru & Rakan Sebaya'
+        },
+        {
+          id: 'gb41',
+          minggu: 'M41',
+          kumpulan: 'Kumpulan 5',
+          tarikh: '08.11 – 12.11.2027',
+          guru: '1. En. Mohd Harith bin Abdul Rahim (Ketua)\n2. Pn. Puspawati binti Parni\n3. Pn. Salbiah binti Buang',
+          tema: 'Penjagaan Buku Teks SPBT & Harta Benda Sekolah'
+        },
+        {
+          id: 'gb42',
+          minggu: 'M42',
+          kumpulan: 'Kumpulan 6',
+          tarikh: '15.11 – 19.11.2027',
+          guru: '1. En. Naim Siddiqi bin Muhd Suhimi (Ketua)\n2. Pn. Siti Fatimah binti Ahmad\n3. Pn. Siti Nadira binti Abu Samah',
+          tema: 'Minggu Perkembangan Akil Baligh & Pemulangan Buku Teks'
+        },
+        {
+          id: 'gb43',
+          minggu: 'M43',
+          kumpulan: 'Kumpulan 1',
+          tarikh: '22.11 – 26.11.2027',
+          guru: '1. En. Ahmad Hariz Aiman (Ketua)\n2. En. Ghozahar bin Ghozi\n3. Cik Hjh. Farah Wahida\n4. Pn. Kamaliah binti Saaban',
+          tema: 'Hari Apresiasi Kecemerlangan Murid 2027'
+        },
+        {
+          id: 'gb44',
+          minggu: 'M44',
+          kumpulan: 'Kumpulan 2',
+          tarikh: '29.11 – 03.12.2027',
+          guru: '1. En. Hasbun Nazli bin Komar (Ketua)\n2. Pn. Mahyun binti Ma’arof\n3. Pn. Norazilah binti Samijan',
+          tema: 'Minggu Akhir Persekolahan, Serahan Tugas & Keselamatan Cuti Akhir Tahun'
+        }
+      ],
       jkKoko: [
         { id: 'ko1', nama: '1. Induk Kokurikulum, PAJSK & SEGAK', peneraju: 'Timb. Pengerusi: En. Shahrun Razi bin Tawfek Ahmad\nSU Kokurikulum: En. Ahmad Hariz Aiman\nSU Sukan: En. Hasbun Nazli | SU PAJSK: Pn. Siti Nadira\nPenyelaras SEGAK: En. Mohd Harith bin Abdul Rahim', tugas: 'Menyelaras perjumpaan mingguan kokurikulum, pelaporan PAJSK dan ujian SEGAK.' },
         { id: 'ko2', nama: '2. Penyelaras Unit-Unit Kokurikulum', peneraju: 'Unit Beruniform: En. Mohamad Azzrul Ariff bin Hamsan\nKelab & Persatuan: En. Ahmad Hariz Aiman\nSukan & Permainan: En. Hasbun Nazli bin Komar\nJurulatih Pasukan Sekolah: En. Hasbun Nazli bin Komar\nPenyelaras Rumah Sukan: Pn. Mahyun binti Ma’arof', tugas: 'Menyelaras aktiviti TKRS, Pengakap, PPIM, Kelab STEM/Bahasa, 1M1S dan Rumah Sukan.' }
@@ -522,6 +900,7 @@
     let activeTab = 'dashboard';
     let isAdminMode = false;
     let pinnedStaffIds = ['s1', 's2', 's3', 's4'];
+    let selectedKumpulanBertugas = 'SEMUA';
 
     function saveState() {
       try {
@@ -643,6 +1022,11 @@
       showToast('Rekod telah dipadam.');
     }
 
+    function setFilterKumpulanBertugas(val) {
+      selectedKumpulanBertugas = val;
+      renderMainContent();
+    }
+
     function exportJson() {
       const blob = new Blob([JSON.stringify(appData, null, 2)], { type: 'application/json' });
       const url = URL.createObjectURL(blob);
@@ -738,6 +1122,7 @@
       const key = staf.nama.replace(/^(EN\.|PN\.|CIK|HJH\.|HJ\.)\s*/gi, '').split(' ').slice(0, 2).join(' ').toLowerCase();
       const matriks = appData.matriksTugas.find((m) => m.nama.toLowerCase().includes(key));
       const kelas = appData.guruKelas.filter((k) => k.guruKelas.toLowerCase().includes(key) || k.pembantu.toLowerCase().includes(key));
+      const bertugas = (appData.guruBertugas || []).filter((g) => g.guru.toLowerCase().includes(key));
 
       const body = document.getElementById('modal-staff-body');
       body.innerHTML = `
@@ -772,6 +1157,16 @@
                   <span class="text-[10px] font-extrabold uppercase text-slate-500">Pengurusan Kelas 2027</span>
                   <div class="mt-1.5 space-y-1">
                     ${kelas.map((k) => `<p class="text-xs font-bold text-slate-800">• ${escHtml(k.kelas)} (${escHtml(k.tahun)}) — Guru Kelas: ${escHtml(k.guruKelas)} | Penolong: ${escHtml(k.pembantu)}</p>`).join('')}
+                  </div>
+                </div>`
+              : ''
+          }
+          ${
+            bertugas.length > 0
+              ? `<div class="rounded-2xl bg-amber-50/60 p-3.5 border border-amber-200/80">
+                  <span class="text-[10px] font-extrabold uppercase text-amber-800">Giliran Guru Bertugas Mingguan (${bertugas.length} Minggu)</span>
+                  <div class="mt-1.5 space-y-1">
+                    ${bertugas.map((g) => `<p class="text-xs font-semibold text-slate-800">• <strong>${escHtml(g.minggu)}</strong> (${escHtml(g.tarikh)}) — ${escHtml(g.tema)}</p>`).join('')}
                   </div>
                 </div>`
               : ''
@@ -828,7 +1223,7 @@
         { id: 'dashboard', code: 'BIDANG 01', label: 'Profil & Maklumat Am', count: 11, icon: 'building-2' },
         { id: 'pentadbiran', code: 'BIDANG 02', label: 'Pengurusan & Pentadbiran', count: appData.jkPentadbiran.length, icon: 'users' },
         { id: 'kurikulum', code: 'BIDANG 03', label: 'Pengurusan Kurikulum', count: appData.jkKurikulum.length, icon: 'book-open' },
-        { id: 'hem', code: 'BIDANG 04', label: 'Hal Ehwal Murid (HEM)', count: appData.jkHem.length, icon: 'shield-check' },
+        { id: 'hem', code: 'BIDANG 04', label: 'Hal Ehwal Murid (HEM)', count: '44 Mgg', icon: 'shield-check' },
         { id: 'kokurikulum', code: 'BIDANG 05', label: 'Kokurikulum & Sukan', count: appData.jkKoko.length, icon: 'award' }
       ];
 
@@ -1307,12 +1702,19 @@
         return;
       }
 
-      // TAB 4: HAL EHWAL MURID (HEM)
+      // TAB 4: HAL EHWAL MURID (HEM) - TERMASUK JADUAL GURU BERTUGAS SETAHUN & TAJUK MINGGUAN
       if (activeTab === 'hem') {
         const takwimHem = appData.takwimHarian.filter((t) => t.bidang.toLowerCase() === 'hem');
+        const listBertugas = (appData.guruBertugas || []).filter((g) => {
+          if (selectedKumpulanBertugas === 'SEMUA') return true;
+          return (g.kumpulan || '').toLowerCase() === selectedKumpulanBertugas.toLowerCase();
+        });
+
         container.innerHTML = `
           <div class="space-y-6">
             ${renderCommitteeTable('D1. Jawatankuasa Pengurusan Hal Ehwal Murid (HEM)', 'jkHem', appData.jkHem)}
+
+            <!-- D2. Senarai Guru Kelas -->
             <div class="bg-white rounded-2xl border border-slate-200/90 shadow-xs overflow-hidden">
               <div class="bg-gradient-to-r from-[#0B2239] to-[#16385C] px-5 py-3.5 border-b-2 border-[#FACC15]">
                 <h2 class="text-sm font-extrabold uppercase tracking-wider text-white">D2. Senarai Guru Kelas &amp; Penolong Guru Kelas Sesi 2027</h2>
@@ -1342,7 +1744,103 @@
                 </table>
               </div>
             </div>
-            ${renderTakwimSection('D3. Takwim Khusus Pengurusan Hal Ehwal Murid (HEM)', takwimHem, 'HEM')}
+
+            <!-- D3. JADUAL LENGKAP GURU BERTUGAS MINGGUAN SETAHUN & TAJUK MINGGUAN 2027 -->
+            <div class="bg-white rounded-2xl border border-slate-200/90 shadow-xs overflow-hidden">
+              <div class="bg-gradient-to-r from-[#0B2239] to-[#16385C] px-5 py-3.5 flex flex-wrap items-center justify-between gap-3 border-b-2 border-[#FACC15]">
+                <div>
+                  <h2 class="text-sm font-extrabold uppercase tracking-wider text-white">
+                    D3. Jadual Guru Bertugas Mingguan Setahun &amp; Tajuk Mingguan 2027 (M01 – M44)
+                  </h2>
+                  <p class="text-xs text-slate-300 mt-0.5">
+                    Penggiliran penuh 6 Kumpulan Guru Bertugas selaras Kalendar Akademik KPM (Kumpulan B • Johor)
+                  </p>
+                </div>
+                <div class="flex flex-wrap items-center gap-2">
+                  <select
+                    onchange="setFilterKumpulanBertugas(this.value)"
+                    class="rounded-lg bg-white/10 text-white border border-white/20 px-2.5 py-1.5 text-xs font-bold focus:outline-none"
+                  >
+                    <option value="SEMUA" class="text-slate-900" ${selectedKumpulanBertugas === 'SEMUA' ? 'selected' : ''}>Semua Kumpulan (M01–M44)</option>
+                    <option value="Kumpulan 1" class="text-slate-900" ${selectedKumpulanBertugas === 'Kumpulan 1' ? 'selected' : ''}>Kumpulan 1 (Ketua: En. Ahmad Hariz)</option>
+                    <option value="Kumpulan 2" class="text-slate-900" ${selectedKumpulanBertugas === 'Kumpulan 2' ? 'selected' : ''}>Kumpulan 2 (Ketua: En. Hasbun Nazli)</option>
+                    <option value="Kumpulan 3" class="text-slate-900" ${selectedKumpulanBertugas === 'Kumpulan 3' ? 'selected' : ''}>Kumpulan 3 (Ketua: En. Mohamad Jamsari)</option>
+                    <option value="Kumpulan 4" class="text-slate-900" ${selectedKumpulanBertugas === 'Kumpulan 4' ? 'selected' : ''}>Kumpulan 4 (Ketua: En. Mohamad Azzrul)</option>
+                    <option value="Kumpulan 5" class="text-slate-900" ${selectedKumpulanBertugas === 'Kumpulan 5' ? 'selected' : ''}>Kumpulan 5 (Ketua: En. Mohd Harith)</option>
+                    <option value="Kumpulan 6" class="text-slate-900" ${selectedKumpulanBertugas === 'Kumpulan 6' ? 'selected' : ''}>Kumpulan 6 (Ketua: En. Naim Siddiqi)</option>
+                  </select>
+                  ${
+                    isAdminMode
+                      ? `<button onclick="addItem('guruBertugas', { minggu: 'M45', kumpulan: 'Kumpulan 1', tarikh: '06.12 – 10.12.2027', guru: '1. [Ketua Guru Bertugas]\\n2. [Guru 2]\\n3. [Guru 3]', tema: 'Tajuk Perhimpunan Mingguan' })" class="rounded-lg bg-[#FACC15] px-2.5 py-1.5 text-xs font-extrabold text-slate-950">+ Tambah Minggu</button>`
+                      : ''
+                  }
+                </div>
+              </div>
+
+              <!-- Panduan Agihan Tugas Harian -->
+              <div class="bg-amber-50/70 border-b border-amber-200/80 px-5 py-3.5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 text-xs">
+                <div class="rounded-xl bg-white p-2.5 border border-amber-200/70">
+                  <span class="font-extrabold text-[#0B2239] block">1. Pagar &amp; Pintu Masuk (7.00 pg)</span>
+                  <span class="text-slate-600 text-[11px]">Menyambut kehadiran murid (Guru Penyayang) &amp; mengawal lalu lintas pagar utama.</span>
+                </div>
+                <div class="rounded-xl bg-white p-2.5 border border-amber-200/70">
+                  <span class="font-extrabold text-[#0B2239] block">2. Perhimpunan &amp; Laporan</span>
+                  <span class="text-slate-600 text-[11px]">Mengendalikan perhimpunan Isnin, menyampaikan tajuk mingguan &amp; mengisi Buku Laporan.</span>
+                </div>
+                <div class="rounded-xl bg-white p-2.5 border border-amber-200/70">
+                  <span class="font-extrabold text-[#0B2239] block">3. Kantin &amp; Program RMT</span>
+                  <span class="text-slate-600 text-[11px]">Memantau agihan RMT/Susu, kebersihan kantin &amp; disiplin murid semasa waktu rehat.</span>
+                </div>
+                <div class="rounded-xl bg-white p-2.5 border border-amber-200/70">
+                  <span class="font-extrabold text-[#0B2239] block">4. Kesihatan, 3K &amp; Balik</span>
+                  <span class="text-slate-600 text-[11px]">Mengurus murid sakit/kecemasan, keceriaan kelas &amp; penyuraian murid waktu balik.</span>
+                </div>
+              </div>
+
+              <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse text-sm">
+                  <thead>
+                    <tr class="bg-slate-100/90 border-b border-slate-200 text-xs uppercase text-slate-600">
+                      <th class="py-3 px-4 font-bold w-24">Minggu</th>
+                      <th class="py-3 px-4 font-bold w-32">Kumpulan</th>
+                      <th class="py-3 px-4 font-bold w-40">Tarikh Persekolahan</th>
+                      <th class="py-3 px-4 font-bold">Senarai Guru Bertugas</th>
+                      <th class="py-3 px-4 font-bold">Tajuk Mingguan / Fokus Perhimpunan</th>
+                      ${isAdminMode ? '<th class="py-3 px-4 w-12"></th>' : ''}
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-slate-100">
+                    ${listBertugas
+                      .map((item, idx) => {
+                        const isCuti = item.minggu.toUpperCase().includes('CUTI');
+                        return `<tr class="${isCuti ? 'bg-amber-100/75 font-semibold' : `hover:bg-amber-50/40 ${idx % 2 === 1 ? 'bg-slate-50/40' : ''}`}">
+                          <td class="py-3 px-4 align-top">
+                            <span class="inline-block rounded-md px-2 py-0.5 text-xs font-black ${isCuti ? 'bg-amber-500 text-slate-950' : 'bg-[#0B2239] text-[#FACC15]'}">
+                              ${isAdminMode ? `<input type="text" value="${escHtml(item.minggu)}" onchange="updateItemField('guruBertugas','${item.id}','minggu',this.value)" class="w-16 rounded bg-white px-1 py-0.5 text-slate-900 text-xs"/>` : escHtml(item.minggu)}
+                            </span>
+                          </td>
+                          <td class="py-3 px-4 font-extrabold text-[#0B2239] align-top text-xs">
+                            ${isAdminMode ? `<input type="text" value="${escHtml(item.kumpulan || '')}" onchange="updateItemField('guruBertugas','${item.id}','kumpulan',this.value)" class="w-full rounded border border-amber-400 bg-amber-50 px-1.5 py-0.5 text-xs"/>` : escHtml(item.kumpulan || '')}
+                          </td>
+                          <td class="py-3 px-4 text-slate-700 font-mono text-xs font-semibold align-top">
+                            ${isAdminMode ? `<input type="text" value="${escHtml(item.tarikh)}" onchange="updateItemField('guruBertugas','${item.id}','tarikh',this.value)" class="w-full rounded border border-amber-400 bg-amber-50 px-1.5 py-0.5 text-xs"/>` : escHtml(item.tarikh)}
+                          </td>
+                          <td class="py-3 px-4 text-slate-800 whitespace-pre-line align-top text-xs sm:text-sm">
+                            ${isAdminMode ? `<textarea rows="3" onchange="updateItemField('guruBertugas','${item.id}','guru',this.value)" class="w-full rounded border border-amber-400 bg-amber-50 px-2 py-1 text-xs">${escHtml(item.guru)}</textarea>` : escHtml(item.guru)}
+                          </td>
+                          <td class="py-3 px-4 text-slate-700 font-medium align-top text-xs sm:text-sm">
+                            ${isAdminMode ? `<input type="text" value="${escHtml(item.tema)}" onchange="updateItemField('guruBertugas','${item.id}','tema',this.value)" class="w-full rounded border border-amber-400 bg-amber-50 px-2 py-1 text-xs"/>` : escHtml(item.tema)}
+                          </td>
+                          ${isAdminMode ? `<td class="py-3 px-4 text-right align-top"><button onclick="deleteItem('guruBertugas','${item.id}')" class="text-rose-600 p-1"><i data-lucide="trash-2" class="h-4 w-4"></i></button></td>` : ''}
+                        </tr>`;
+                      })
+                      .join('')}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            ${renderTakwimSection('D4. Takwim Khusus Pengurusan Hal Ehwal Murid (HEM)', takwimHem, 'HEM')}
           </div>`;
         lucide.createIcons();
         return;
